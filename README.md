@@ -18,8 +18,7 @@ really. Yet.
 
 My skills include:
 
-- Fullstack development
-- Java
+- _Fullstack development_
 - Typescript
 - React
 - Flutter
